@@ -1,0 +1,44 @@
+{
+ "product": "imagery",
+ "header": {
+  "refTime": "2026-08-16T00:00:00Z",
+  "source": "Earth Genome yearly mosaic V7 (Sentinel-2, August 2025 to August 2026), ESA WorldCover 2021 v200 and its Sentinel-2 composites, NASA Blue Marble"
+ },
+ "index": "land/imagery/index.json",
+ "version": "cf5a23f49c7c",
+ "generated": "2026-12-26T09:18:26Z",
+ "citation": "Earth Genome, Earth Index imagery V7, https://source.coop/earthgenome/earthindeximagery-v7; Zanaga, D. et al. (2022), ESA WorldCover 10 m 2021 v200, https://doi.org/10.5281/zenodo.7254221; St\u00f6ckli, R. et al. (2005), The Blue Marble Next Generation, NASA Earth Observatory",
+ "sourceKey": {
+  "squares": 17849,
+  "digest": "92802158a06e4c86"
+ },
+ "features": {
+  "total": 346
+ },
+ "tiles": {
+  "count": 2893197,
+  "bytes": 37152720282,
+  "byZoom": {
+   "8": 12930,
+   "9": 47945,
+   "10": 182836,
+   "11": 709697,
+   "12": 1939789
+  }
+ },
+ "controls": {
+  "landmarks": [
+   "Lake Victoria",
+   "the Congo forest",
+   "the Greenland ice sheet",
+   "the Sahara"
+  ],
+  "blocks": 13105,
+  "lacking": 0.0
+ },
+ "cells": {
+  "count": 346,
+  "largest": 409276502,
+  "seconds": 87796
+ }
+}

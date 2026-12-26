@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "imagery",
+ "title": "The land from above: a cloud-free picture of the world's land and shores at up to 38 m, as tile archives (Earth Genome, ESA, NASA)",
+ "fate": "carried",
+ "reason": "not due: checked 0.4 h ago, runs every 720 h",
+ "checked": "2026-12-26T09:18:28Z",
+ "began": "2026-12-26T09:18:26Z",
+ "updated": "2026-12-26T09:18:28Z",
+ "hour": "2026-08-16T00:00:00Z",
+ "modelRun": null,
+ "source": "Earth Genome yearly mosaic V7 (Sentinel-2, August 2025 to August 2026), ESA WorldCover 2021 v200 and its Sentinel-2 composites, NASA Blue Marble",
+ "hours": [
+  "2026-08-16T00:00:00Z"
+ ],
+ "files": {
+  "imagery.json": {
+   "bytes": 1140,
+   "sha256": "c1ee69c932770eedd590a08add0597779ef067c3d512c9f4c461d1a564417593"
+  }
+ },
+ "trees": {
+  "land/imagery": "cf5a23f49c7c"
+ }
+}
