@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T09:45:27Z",
+ "mode": "full",
+ "fates": {
+  "worldcover": "carried",
+  "imagery": "carried"
+ },
+ "reasons": {
+  "worldcover": "not due: checked 312.0 h ago, runs every 720 h",
+  "imagery": "not due: checked 168.4 h ago, runs every 720 h"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}
